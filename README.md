@@ -1,3 +1,5 @@
+<img width="1000"  src="https://github.com/user-attachments/assets/2270eedb-23c9-4a73-9845-bfd636cd1ebd" />
+
 # BadgerBeam 
 ### for when you're trying to focus on something other than Badger (the cat). 
 
