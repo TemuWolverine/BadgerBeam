@@ -18,7 +18,8 @@ The lengths are approx what *I* used, but there is nothing stopping you from usi
 * 350mm x 12.7mm dowel x 2
 * 500mm x 16mm dowel x2 
 * 400mm x [3x20mm Aluminium flat bar](https://www.bunnings.com.au/metal-mate-20-x-3mm-1m-aluminium-flat-bar-silver-1m_p1064265) x2
-* 400mm Acrylic diffuser
+* 400mm [Acrylic diffuser](https://jycaplastics.com.au/product/opal-white-light-diffusing-acrylic-sheet/) 
+* [FCOB LED](https://www.aliexpress.com/item/1005001614814078.html) - make sure to select the 12v variant. IP30 is sufficient
 
 * M5 Hardware
     * 4x grub screws
