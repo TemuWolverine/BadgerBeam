@@ -570,7 +570,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "BadgerBeam.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
